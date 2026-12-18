@@ -7,6 +7,16 @@
     <groupId>org.example</groupId>
     <artifactId>Low-Level-Design</artifactId>
     <version>1.0-SNAPSHOT</version>
+    <dependencies>
+        <!-- Source: https://mvnrepository.com/artifact/org.projectlombok/lombok -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.48</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
